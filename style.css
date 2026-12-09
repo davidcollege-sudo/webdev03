@@ -1,0 +1,50 @@
+#head{
+	background-color: darkblue;
+	color: white;
+	height: 200px;
+	display: flex;
+}
+.title{
+	margin-left: 450px;
+}
+
+#photo{
+	width: 200px;
+	height: 200px;
+	text-align: left;	
+}
+
+h1{
+	font-size: 50px;
+}
+
+div{
+	background-color: white;
+}
+
+.box{
+	height: 200px;
+	border: 2px solid black;
+	margin: 10px;
+	flex-grow: auto;
+
+}
+
+.boxtwo{
+	width: 15%;
+	height: 415px;
+	border: 2px solid black;
+	margin: 10px;
+    flex-grow: auto;
+}
+
+.flex{
+	display: flex;
+	background-color: grey;
+
+}
+.parent{
+	flex-direction: column;
+	width: 100%;
+	background-color: grey;
+}
